@@ -1,10 +1,10 @@
-Olá![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) o meu Nome é Nicolas
+Olá![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif), o meu nome é Nicolas
 ================================================================================================================================================
 
 Sou back-end
 ------------
 
-Gosto de projeto com javascript ou python
+Gosto de programar em typescript e python
 
 * ✉️  You can contact me at [nicknagildo1305@gmail.com](mailto:nicknagildo1305@gmail.com)
 
